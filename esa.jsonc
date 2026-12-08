@@ -1,0 +1,8 @@
+{
+  "name": "home",
+  "installCommand": "",
+  "buildCommand": "",
+  "assets": {
+    "directory": "./"
+  }
+}
